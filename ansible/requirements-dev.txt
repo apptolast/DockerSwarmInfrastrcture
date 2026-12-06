@@ -8,9 +8,9 @@ ansible-compat==26.6.0 \
     --hash=sha256:739c4d10c791000c4b353f5e725e9ebafb6384dbeb00b94c7c8ac3ee2c172337 \
     --hash=sha256:ad00d3cff84a961165a7dd90f175fd9a4584e2e602e9d8af2062ce7c479dd350
     # via ansible-lint
-ansible-core==2.21.5 \
-    --hash=sha256:08886f9f3e23d129aa98a01271c4a47833516e1cb7c737a246788cb474f41222 \
-    --hash=sha256:65bb3148c58ebb843cd5074004c805f404f152114d98476dd823324616c9c6cb
+ansible-core==2.22.1 \
+    --hash=sha256:12faa3d9d61e4334bc8b38be6bb896196feafd240778c119f31e901329a79b59 \
+    --hash=sha256:6e6d1a811f23e811b3279ffc18d856a885647402f60d342276885ba9d5e70475
     # via
     #   -r requirements-dev.in
     #   ansible-compat
